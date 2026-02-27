@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "OliverApp",
+    "slug": "OliverApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/WD2 (1).gif",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#000000",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/WD2 (1).gif",
+        "backgroundColor": "#000000"
+
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
